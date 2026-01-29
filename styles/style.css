@@ -1,0 +1,57 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-family: "Arial", sans-serif;
+}
+
+body {
+  padding: 20px;
+}
+
+li {
+  list-style-type: none;
+  margin-left: 5px;
+  font-style: italic;
+}
+
+h1 {
+  font-size: 48px;
+  width: 500px;
+  margin: 10px auto 50px auto;
+  padding: 20px;
+  text-align: center;
+  background-color: rgb(228, 241, 246);
+  color: rgb(70, 8, 8);
+}
+
+h2 {
+  font-size: 32px;
+  color: rebeccapurple;
+  margin: 20px 0 10px 0;
+}
+
+h3 {
+  font-size: 24px;
+  color: rebeccapurple;
+  margin: 10px 0;
+}
+
+.recipe-links {
+  text-decoration: none;
+  color: rgb(82, 164, 31);
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.recipe-main-img {
+  display: block;
+  width: 500px;
+  height: 500px;
+  border-radius: 20px;
+  margin: 100px auto;
+}
+
+.step-list li {
+  margin-bottom: 5px;
+  font-style: normal;
+}
